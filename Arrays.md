@@ -42,7 +42,7 @@ fun minSubArrayLen(target: Int, nums: IntArray): Int {
 }
 
 ```
-**Prefix Sum Technique:**
+**3. Prefix Sum Technique:**
 
 **Problem:** Given an array of integers nums and an integer k, return the total number of continuous subarrays whose sum equals k.
 
