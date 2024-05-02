@@ -63,8 +63,26 @@ fun subarraySum(nums: IntArray, k: Int): Int {
 
 ```
 
+**4. Binary Search Technique:**
+
+**Problem:** Given a sorted array of integers nums and a target value target, return the index of the target value in the array or -1 if it is not present.
+
 **Example:**
 ```kotlin
+fun binarySearch(nums: IntArray, target: Int): Int {
+    var left = 0
+    var right = nums.size - 1
+    
+    while (left <= right) {
+        val mid = left + (right - left) / 2
+        when {
+            nums[mid] == target -> return mid
+            nums[mid] < target -> left = mid + 1
+            else -> right = mid - 1
+        }
+    }
+    return -1 // Not found
+}
 ```
 
 **Example:**
