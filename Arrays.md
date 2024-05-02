@@ -42,8 +42,25 @@ fun minSubArrayLen(target: Int, nums: IntArray): Int {
 }
 
 ```
+**Prefix Sum Technique:**
+
+**Problem:** Given an array of integers nums and an integer k, return the total number of continuous subarrays whose sum equals k.
+
 **Example:**
 ```kotlin
+fun subarraySum(nums: IntArray, k: Int): Int {
+    var count = 0
+    var currentSum = 0
+    val prefixSumMap = mutableMapOf(0 to 1)
+    
+    for (num in nums) {
+        currentSum += num
+        count += prefixSumMap.getOrDefault(currentSum - k, 0)
+        prefixSumMap[currentSum] = prefixSumMap.getOrDefault(currentSum, 0) + 1
+    }
+    return count
+}
+
 ```
 
 **Example:**
