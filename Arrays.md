@@ -18,5 +18,58 @@ fun twoSum(numbers: IntArray, target: Int): IntArray {
     }
     return intArrayOf(-1, -1) // Not found
 }
+```
+**2. Sliding Window Technique:**
 
+**Problem:** Given an array of integers nums and an integer target, return the minimum length of a contiguous subarray whose sum is greater than or equal to the target.
+
+**Example:**
+```kotlin
+fun minSubArrayLen(target: Int, nums: IntArray): Int {
+    var left = 0
+    var minLength = Int.MAX_VALUE
+    var currentSum = 0
+    
+    for (right in nums.indices) {
+        currentSum += nums[right]
+        while (currentSum >= target) {
+            minLength = minOf(minLength, right - left + 1)
+            currentSum -= nums[left]
+            left++
+        }
+    }
+    return if (minLength == Int.MAX_VALUE) 0 else minLength
+}
+
+```
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
+```
+
+**Example:**
+```kotlin
 ```
