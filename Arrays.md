@@ -1,8 +1,8 @@
 **1. Two Pointers Technique:**
 
-*** Problem:** Given a sorted array of integers numbers and a target value target, return the indices of the two numbers such that they add up to the target.
+**Problem:** Given a sorted array of integers numbers and a target value target, return the indices of the two numbers such that they add up to the target.
 
-*** Example:**
+**Example:**
 ```kotlin
 fun twoSum(numbers: IntArray, target: Int): IntArray {
     var left = 0
