@@ -45,11 +45,12 @@ fun insertNode(head: ListNode?, value: Int, position: Int): ListNode? {
 
 ```
 
-Deletion Technique:
+**3. Deletion Technique:**
 
-Problem: Given a linked list and a value, delete the first occurrence of the value from the linked list.
+**Problem:** Given a linked list and a value, delete the first occurrence of the value from the linked list.
 
 **Example:**
+
 ```kotlin
 fun deleteNode(head: ListNode?, value: Int): ListNode? {
     if (head == null) return null
@@ -68,11 +69,32 @@ fun deleteNode(head: ListNode?, value: Int): ListNode? {
 
 ```
 
-Reversal Technique:
+**4. Reversal Technique:**
 
-Problem: Given a linked list, reverse it.
+**Problem:** Given a linked list, reverse it.
 
 **Example:**
+
+```kotlin
+fun reverseList(head: ListNode?): ListNode? {
+    var prev: ListNode? = null
+    var current = head
+    while (current != null) {
+        val next = current.next
+        current.next = prev
+        prev = current
+        current = next
+    }
+    return prev
+}
+```
+
+**5. Cycle Detection Technique:**
+
+**Problem:** Given a linked list, determine if it contains a cycle.
+
+**Example:**
+
 ```kotlin
 fun hasCycle(head: ListNode?): Boolean {
     var slow = head
@@ -89,31 +111,12 @@ fun hasCycle(head: ListNode?): Boolean {
 
 ```
 
-Cycle Detection Technique:
+**6. Merge Technique:**
 
-Problem: Given a linked list, determine if it contains a cycle.
-**Example:**
-```kotlin
-fun hasCycle(head: ListNode?): Boolean {
-    var slow = head
-    var fast = head
-    while (fast?.next != null && fast.next?.next != null) {
-        slow = slow?.next
-        fast = fast.next?.next
-        if (slow == fast) {
-            return true
-        }
-    }
-    return false
-}
-
-```
-
-Merge Technique:
-
-Problem: Given two sorted linked lists, merge them into a single sorted linked list
+**Problem:** Given two sorted linked lists, merge them into a single sorted linked list
 
 **Example:**
+
 ```kotlin
 fun mergeTwoLists(l1: ListNode?, l2: ListNode?): ListNode? {
     if (l1 == null) return l2
@@ -129,11 +132,12 @@ fun mergeTwoLists(l1: ListNode?, l2: ListNode?): ListNode? {
 
 ```
 
-Intersection Technique:
+**7. Intersection Technique:**
 
-Problem: Given two linked lists, determine if they intersect and return the intersection node. Note that the intersection is defined based on reference, not value.
+**Problem:** Given two linked lists, determine if they intersect and return the intersection node. Note that the intersection is defined based on reference, not value.
 
 **Example:**
+
 ```kotlin
 fun getIntersectionNode(headA: ListNode?, headB: ListNode?): ListNode? {
     var pA = headA
@@ -146,11 +150,13 @@ fun getIntersectionNode(headA: ListNode?, headB: ListNode?): ListNode? {
 }
 
 ```
-Middle of the Linked List Technique:
 
-Problem: Given a non-empty linked list, return the middle node of the linked list. If there are two middle nodes, return the second middle node.
+**8. Middle of the Linked List Technique:**
+
+**Problem:** Given a non-empty linked list, return the middle node of the linked list. If there are two middle nodes, return the second middle node.
 
 **Example:**
+
 ```kotlin
 fun middleNode(head: ListNode?): ListNode? {
     var slow = head
@@ -164,11 +170,12 @@ fun middleNode(head: ListNode?): ListNode? {
 
 ```
 
-Palindrome Technique:
+**9. Palindrome Technique:**
 
-Problem: Given a singly linked list, determine if it is a palindrome.
+**Problem:** Given a singly linked list, determine if it is a palindrome.
 
 **Example:**
+
 ```kotlin
 fun isPalindrome(head: ListNode?): Boolean {
     var slow = head
@@ -199,11 +206,12 @@ fun isPalindrome(head: ListNode?): Boolean {
 
 ```
 
-Intersection Point Detection Technique:
+**10. Intersection Point Detection Technique:**
 
-Problem: Given two singly linked lists, determine if they intersect at some point and return the intersection node if they do.
+**Problem:** Given two singly linked lists, determine if they intersect at some point and return the intersection node if they do.
 
 **Example:**
+
 ```kotlin
 fun getIntersectionNode(headA: ListNode?, headB: ListNode?): ListNode? {
     var pA = headA
@@ -217,11 +225,12 @@ fun getIntersectionNode(headA: ListNode?, headB: ListNode?): ListNode? {
 
 ```
 
-Flattening a Multilevel Doubly Linked List Technique:
+**11. Flattening a Multilevel Doubly Linked List Technique:**
 
-Problem: Given a doubly linked list with child pointers, flatten it into a single-level linked list.
+**Problem:** Given a doubly linked list with child pointers, flatten it into a single-level linked list.
 
 **Example:**
+
 ```kotlin
 class Node(var `val`: Int) {
     var prev: Node? = null
@@ -256,11 +265,12 @@ fun getTail(node: Node): Node {
 
 ```
 
-Reorder Linked List Technique:
+**12. Reorder Linked List Technique:**
 
-Problem: Given a singly linked list, reorder it such that nodes from the second half are inserted alternately into the first half.
+**Problem:** Given a singly linked list, reorder it such that nodes from the second half are inserted alternately into the first half.
 
 **Example:**
+
 ```kotlin
 fun reorderList(head: ListNode?) {
     val middle = findMiddle(head)
@@ -306,11 +316,12 @@ fun mergeLists(l1: ListNode?, l2: ListNode?) {
 
 ```
 
-Clone Linked List with Random Pointer Technique:
+**13. Clone Linked List with Random Pointer Technique:**
 
-Problem: Given a linked list where each node has a next pointer and a random pointer, clone the linked list.
+**Problem:** Given a linked list where each node has a next pointer and a random pointer, clone the linked list.
 
 **Example:**
+
 ```kotlin
 class Node(var `val`: Int) {
     var next: Node? = null
@@ -334,11 +345,13 @@ fun copyRandomList(head: Node?): Node? {
 }
 
 ```
-Detecting Cycle and Finding Start of Cycle Technique:
 
-Problem: Given a linked list, detect if it contains a cycle. If it does, find the start of the cycle.
+**14. Detecting Cycle and Finding Start of Cycle Technique:**
+
+**Problem:** Given a linked list, detect if it contains a cycle. If it does, find the start of the cycle.
 
 **Example:**
+
 ```kotlin
 fun detectCycle(head: ListNode?): ListNode? {
     var slow = head
@@ -363,11 +376,12 @@ fun detectCycle(head: ListNode?): ListNode? {
 
 ```
 
-Swapping Nodes in Pairs Technique:
+**15. Swapping Nodes in Pairs Technique:**
 
-Problem: Given a linked list, swap every two adjacent nodes and return its head.
+**Problem:** Given a linked list, swap every two adjacent nodes and return its head.
 
 **Example:**
+
 ```kotlin
 fun swapPairs(head: ListNode?): ListNode? {
     val dummy = ListNode(0)
@@ -386,11 +400,12 @@ fun swapPairs(head: ListNode?): ListNode? {
 
 ```
 
-Removing N-th Node from End Technique:
+**16. Removing N-th Node from End Technique:**
 
-Problem: Given a linked list, remove the n-th node from the end of the list and return its head.
+**Problem:** Given a linked list, remove the n-th node from the end of the list and return its head.
 
 **Example:**
+
 ```kotlin
 fun removeNthFromEnd(head: ListNode?, n: Int): ListNode? {
     val dummy = ListNode(0)
@@ -410,11 +425,12 @@ fun removeNthFromEnd(head: ListNode?, n: Int): ListNode? {
 
 ```
 
-Partitioning a Linked List Technique:
+**17. Partitioning a Linked List Technique:**
 
 Problem: Given a linked list and a value x, partition it such that all nodes less than x come before nodes greater than or equal to x.
 
 **Example:**
+
 ```kotlin
 fun partition(head: ListNode?, x: Int): ListNode? {
     val beforeHead = ListNode(0)
@@ -439,11 +455,12 @@ fun partition(head: ListNode?, x: Int): ListNode? {
 
 ```
 
-Rotating a Linked List Technique:
+**18. Rotating a Linked List Technique:**
 
-Problem: Given a linked list, rotate the list to the right by k places, where k is non-negative.
+**Problem:** Given a linked list, rotate the list to the right by k places, where k is non-negative.
 
 **Example:**
+
 ```kotlin
 fun rotateRight(head: ListNode?, k: Int): ListNode? {
     if (head == null || head.next == null || k == 0) return head
