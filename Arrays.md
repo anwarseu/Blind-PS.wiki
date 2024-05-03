@@ -247,6 +247,12 @@ fun findMaxLength(nums: IntArray): Int {
     return maxLength
 }
 
+fun main() {
+    val nums = intArrayOf(0, 1, 0, 1, 1, 0, 0)
+    val maxLength = findMaxLength(nums)
+    println("Maximum length of contiguous subarray with equal number of 0s and 1s: $maxLength") // Output: 4
+}
+
 ```
 **12. Sorting Technique:**
 
