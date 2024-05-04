@@ -117,7 +117,7 @@ fun coinChange(coins: IntArray, amount: Int): Int {
 
 **6. Longest Increasing Subsequence (LIS):**
 
-**Problem: ** Given an unsorted array of integers, find the length of the longest increasing subsequence.
+**Problem:** Given an unsorted array of integers, find the length of the longest increasing subsequence.
 
 **Example**
 
