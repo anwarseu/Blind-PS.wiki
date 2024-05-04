@@ -42,6 +42,7 @@ fun fib(n: Int): Int {
 fun knapsack(weights: IntArray, values: IntArray, capacity: Int): Int {
     val n = weights.size
     val dp = Array(n + 1) { IntArray(capacity + 1) }
+
     for (i in 0..n) {
         for (w in 0..capacity) {
             if (i == 0 || w == 0) {
@@ -56,6 +57,13 @@ fun knapsack(weights: IntArray, values: IntArray, capacity: Int): Int {
     return dp[n][capacity]
 }
 
+fun main() {
+    val weights = intArrayOf(10, 20, 30)
+    val values = intArrayOf(60, 100, 120)
+    val capacity = 50
+    val maxValue = knapsack(weights, values, capacity)
+    println("Maximum value that can be put in knapsack: $maxValue")
+}
 ```
 
 **4. Longest Common Subsequence (LCS):**
